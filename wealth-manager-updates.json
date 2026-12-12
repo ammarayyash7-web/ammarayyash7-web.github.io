@@ -4,37 +4,37 @@
     "scope": "wealth-manager",
     "platform": "android",
     "applicationId": "com.ammarayyash.wealthmanager",
-    "version": "1.0.41",
-    "build": 42,
-    "bytes": 88894208,
-    "sha256": "6148c382d8b8af309cee09e938b3f4589d2d4bb744b40bbf1ffdc3b1d76a1426",
-    "url": "https://github.com/ammarayyash7-web/ammarayyash7-web.github.io/releases/download/wealth-manager-v1.0.41/wealth-manager-android-1.0.41.apk",
+    "version": "1.0.42",
+    "build": 43,
+    "bytes": 88910672,
+    "sha256": "aaedef8b2d0c4c62f609dcdc33015cb4dbd58b73998ab587c3f29119b8679a97",
+    "url": "https://github.com/ammarayyash7-web/ammarayyash7-web.github.io/releases/download/wealth-manager-v1.0.42/wealth-manager-android-1.0.42.apk",
     "certificateSha256": "8ba4a0f401c187a4c6b4c9b582f806451c9ed9132511a25b9ca628bf796fdd6e",
-    "signature": "IubvNEeYLgfK+cSci8u7ms3703dzQe21Dl6M6VxgpNrOMPX48d0N7OIMcWQfbZELQVotBHhPcOP8b+btL+iKCw=="
+    "signature": "ElycL2J/66L5KWGWjXrp3gQRfZz7b++vhz1KqH9ERUKUVC5PoVVrdtFDIgJwYCgV9p6VV+iuK9Ohbn7hhNAvBQ=="
   },
   "originalAndroid": {
     "scope": "wealth-manager",
     "platform": "android",
     "applicationId": "com.example.wealth_manager",
-    "version": "1.0.41",
-    "build": 42,
-    "bytes": 88894208,
-    "sha256": "2932420ac5e786ba99ad594ff407015bea7116c8d585fd3d9f0a097b7be7733e",
-    "url": "https://github.com/ammarayyash7-web/ammarayyash7-web.github.io/releases/download/wealth-manager-v1.0.41/wealth-manager-original-android-1.0.41.apk",
+    "version": "1.0.42",
+    "build": 43,
+    "bytes": 88910672,
+    "sha256": "07b3102dca0de3c87a123b05423c8223d3ff185f86f9effcc756e2f9fbeb45e1",
+    "url": "https://github.com/ammarayyash7-web/ammarayyash7-web.github.io/releases/download/wealth-manager-v1.0.42/wealth-manager-original-android-1.0.42.apk",
     "certificateSha256": "e4d4515befb31d526137b76cae82d7637a43d80170f31b18aed6559bfaf21bf4",
-    "signature": "rtt57HDyQslU51WVuPDjqSCjiaFzR/9BMu5P1ebNMUMXIifOcNpGU2aSJFztGevtLZJMhSjtr51I6eZ/QIj5AQ=="
+    "signature": "ppqgE4+7ACVxa0jOXqeoRm81cLr95qwtEEXbOwHzU+SzazFGy63BbdL22NMildpJw1wDz6ZJ9wPMwPSHiJbcAw=="
   },
   "windows": {
     "scope": "wealth-manager",
     "platform": "windows",
     "applicationId": "wealth_manager",
-    "version": "1.0.41",
-    "build": 42,
-    "bytes": 22604947,
-    "sha256": "4b0aa0a498076bfc308bb65f733a288a6ac615d3109ca7d65ab86655332e2ba6",
-    "url": "https://github.com/ammarayyash7-web/ammarayyash7-web.github.io/releases/download/wealth-manager-v1.0.41/wealth-manager-windows-1.0.41.zip",
+    "version": "1.0.42",
+    "build": 43,
+    "bytes": 22585904,
+    "sha256": "8c87844425c2eb9cfd3221c2161a3f7a7d8ee426b1588a584cc30dfa604f1176",
+    "url": "https://github.com/ammarayyash7-web/ammarayyash7-web.github.io/releases/download/wealth-manager-v1.0.42/wealth-manager-windows-1.0.42.zip",
     "folder": "WealthManagerWindows",
     "executable": "wealth_manager.exe",
-    "signature": "tsKsxtqNNtBHfTBUs0N0ro12J+ZrKNZpvwmad+e3P9FdZomIMi5ecE3iEKuFEZgW4Kh+vJ9qJzJRXL5GmfRzAg=="
+    "signature": "ZPZ2pouzyGqwlvbhhh6KaNCMoRvqAnBKKDN46QQyEYhZojpE3/5W4tp39pQZn8HAE9VbQtOVO/FijMS3kJHhDw=="
   }
 }
